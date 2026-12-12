@@ -18,7 +18,7 @@ import {
 
 const SearchItemTab = props => {
   return (
-    <div className={`item-tab ${props.active && "active"}`}>
+    <div className={`item-tab ${(props.active && "active") || ""}`}>
       <FontAwesomeIcon icon={props.icon} />
       &nbsp;&nbsp;&nbsp;{props.children}
     </div>
@@ -27,7 +27,7 @@ const SearchItemTab = props => {
 
 const SearchItemRoundTrip = props => {
   return (
-    <div className={`item-roundtrip ${props.active && "active"}`}>
+    <div className={`item-roundtrip ${(props.active && "active") || ""}`}>
       {props.children}
     </div>
   );

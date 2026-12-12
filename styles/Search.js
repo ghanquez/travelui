@@ -33,7 +33,7 @@ const SearchStyles = styled.div`
 
   .item-tab {
     height: 100%;
-    place-self: center stretch;
+    align-content: center;
     grid-row: 1;
     grid-column: span 2;
     background-color: ${inactiveTabColor};
